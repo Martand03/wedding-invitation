@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { config } from '../config'
 import { burst } from './Petals'
 
-const MAX = 200
+const MAX = 300
 const clamp = (v) => Math.max(0, Math.min(MAX, v))
 
 function useCountdown(iso) {
