@@ -1,4 +1,4 @@
-# Aarav & Ananya – Wedding Invitation (React + Vite)
+# Madhura & Jiju – Wedding Invitation (React + Vite)
 
 ## Run it
 ```bash
