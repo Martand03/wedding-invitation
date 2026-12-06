@@ -3,9 +3,9 @@ export const config = {
   couple: {
     groom: 'Jiju',
     bride: 'Madhura',
-    groomParents: 'Mr. Jiju Papa & Mrs. Jiju Mummy',
-    brideParents: 'Mr. Arvind Mahamuni & Mrs. Devyani Mahamuni',
-    intro: 'request the pleasure of your company at their wedding',
+    groomParents: 'Mrs. Jiju Mummy & Mr. Jiju Papa',
+    brideParents: 'Mrs. Devyani Mahamuni & Mr. Arvind Mahamuni',
+    intro: 'Request the pleasure of your company at their wedding',
   },
 
   // Countdown target (keep the +05:30 for India time)
