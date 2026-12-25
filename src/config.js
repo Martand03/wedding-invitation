@@ -11,7 +11,7 @@ export const config = {
   // Countdown target (keep the +05:30 for India time)
   date: {
     iso: '2027-02-03T12:25:00+05:30',
-    weekday: 'TUESDAY', day: '3', month: 'February', year: '2027',
+    weekday: 'WEDNESDAY', day: '3', month: 'February', year: '2027',
     line: 'Pheras at 12:25 pm · Ashwamegh Multipurpose Hall, Karad, Maharashtra.',
     seeYou: 'See you on Wednesday, 3 February 2027',
   },
