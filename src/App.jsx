@@ -29,7 +29,7 @@ export default function App() {
         <Reveal id="date"><SaveDate /></Reveal>
         <Reveal id="fest"><Festivities /></Reveal>
         <Reveal id="story"><Story /></Reveal>
-        <Reveal id="recep"><Reception /></Reveal>
+        {/* <Reveal id="recep"><Reception /></Reveal> */}
         <Reveal id="reach"><Reach /></Reveal>
         <Reveal id="rsvp"><Rsvp /></Reveal>
       </main>

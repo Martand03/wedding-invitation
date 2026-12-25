@@ -35,6 +35,7 @@ export default function Rsvp() {
         </div>
       )}
       <footer>{config.footer}</footer>
+      <footer>{config.footer1}</footer>
     </>
   )
 }

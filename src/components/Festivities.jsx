@@ -18,7 +18,7 @@ export default function Festivities() {
               <div className="when">{e.when}</div>
               <h3>{e.name}</h3>
               <div className="where">{e.where}</div>
-              <div className="dress"><i style={{ background: e.swatch }} /><div><span>DRESS CODE</span>{e.dress}</div></div>
+              {/* <div className="dress"><i style={{ background: e.swatch }} /><div><span>DRESS CODE</span>{e.dress}</div></div> */}
             </div>
           </article>
         ))}
